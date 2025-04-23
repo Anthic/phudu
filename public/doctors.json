@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sarah Johnson",
+    "image": "https://i.ibb.co.com/PGMNmXvc/200-amina.jpg",
+    "education": "MD, Johns Hopkins University",
+    "specialty": "Cardiology",
+    "experience": "12 years",
+    "registrationNumber": "MED-23489",
+    "hospital": "Johns Hopkins Hospital, Baltimore",
+    "fee": "500",
+    "availability": "Monday, Wednesday, Friday",
+    "availableToday": true,
+    "about": "Dr. Sarah Johnson is a board-certified cardiologist with over 12 years of experience in treating cardiovascular diseases."
+  },
+  {
+    "id": 2,
+    "name": "Dr. Michael Chen",
+    "image": "https://i.ibb.co.com/WWMbHr1V/1725804913502.jpg",
+    "education": "MD, Stanford Medical School",
+    "specialty": "Neurology",
+    "experience": "8 years",
+    "registrationNumber": "MED-76521",
+    "hospital": "Stanford Hospital, Palo Alto",
+    "fee": "450",
+    "availability": "Tuesday, Thursday",
+    "availableToday": false,
+    "about": "Dr. Michael Chen specializes in neurological disorders with a focus on migraine treatment and prevention."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Amina Patel",
+    "image": "https://i.ibb.co.com/gMp4gcVd/images-1.jpg",
+    "education": "MBBS, Harvard Medical School",
+    "specialty": "Pediatrics",
+    "experience": "15 years",
+    "registrationNumber": "MED-45632",
+    "hospital": "Boston Children's Hospital",
+    "fee": "400",
+    "availability": "Monday, Wednesday, Friday",
+    "availableToday": true,
+    "about": "Dr. Amina Patel has extensive experience in pediatric care and child development."
+  },
+  {
+    "id": 4,
+    "name": "Dr. James Wilson",
+    "image": "https://i.ibb.co.com/chpxBZz8/images-2.jpg",
+    "education": "MD, Mayo Medical School",
+    "specialty": "Orthopedics",
+    "experience": "10 years",
+    "registrationNumber": "MED-98732",
+    "hospital": "Mayo Clinic, Rochester",
+    "fee": "550",
+    "availability": "Monday, Tuesday, Thursday",
+    "availableToday": true,
+    "about": "Dr. James Wilson is an orthopedic surgeon specializing in sports injuries and joint replacements."
+  },
+  {
+    "id": 5,
+    "name": "Dr. Emily Rodriguez",
+    "image": "https://i.ibb.co.com/JR694P0C/images-3.jpg",
+    "education": "MD, UCLA Medical Center",
+    "specialty": "Dermatology",
+    "experience": "9 years",
+    "registrationNumber": "MED-34576",
+    "hospital": "UCLA Medical Center, Los Angeles",
+    "fee": "350",
+    "availability": "Wednesday, Friday",
+    "availableToday": false,
+    "about": "Dr. Emily Rodriguez specializes in cosmetic dermatology and skin cancer prevention."
+  },
+  {
+    "id": 6,
+    "name": "Dr. David Kim",
+    "image": "https://i.ibb.co.com/ynhts5c9/images-4.jpg",
+    "education": "MD, Duke University",
+    "specialty": "Psychiatry",
+    "experience": "11 years",
+    "registrationNumber": "MED-67234",
+    "hospital": "Duke University Hospital",
+    "fee": "380",
+    "availability": "Monday, Thursday, Friday",
+    "availableToday": true,
+    "about": "Dr. David Kim focuses on mental health treatment with expertise in anxiety and depression."
+  },
+  {
+    "id": 7,
+    "name": "Dr. Lisa Thompson",
+    "image": "https://i.ibb.co.com/236HmVTb/images-5.jpg",
+    "education": "MD, University of Michigan",
+    "specialty": "Endocrinology",
+    "experience": "7 years",
+    "registrationNumber": "MED-54321",
+    "hospital": "University of Michigan Hospital",
+    "fee": "420",
+    "availability": "Tuesday, Wednesday",
+    "availableToday": false,
+    "about": "Dr. Lisa Thompson specializes in diabetes management and hormonal disorders."
+  },
+  {
+    "id": 8,
+    "name": "Dr. Robert Martinez",
+    "image": "https://i.ibb.co.com/B2NTTcfh/images-6.jpg",
+    "education": "MD, Columbia University",
+    "specialty": "Gastroenterology",
+    "experience": "14 years",
+    "registrationNumber": "MED-87651",
+    "hospital": "NewYork-Presbyterian Hospital",
+    "fee": "480",
+    "availability": "Monday, Wednesday, Friday",
+    "availableToday": true,
+    "about": "Dr. Robert Martinez is a gastroenterologist specializing in digestive disorders and endoscopy."
+  },
+  {
+    "id": 9,
+    "name": "Dr. Jennifer Lewis",
+    "image": "https://i.ibb.co.com/rfXH1sGD/images-7.jpg",
+    "education": "MD, Yale University",
+    "specialty": "Oncology",
+    "experience": "13 years",
+    "registrationNumber": "MED-23456",
+    "hospital": "Yale New Haven Hospital",
+    "fee": "600",
+    "availability": "Tuesday, Thursday",
+    "availableToday": false,
+    "about": "Dr. Jennifer Lewis is an oncologist specializing in breast cancer treatment."
+  },
+  {
+    "id": 10,
+    "name": "Dr. Thomas Parker",
+    "image": "https://i.ibb.co.com/rKHy2Cfb/images.jpg",
+    "education": "MD, University of Pennsylvania",
+    "specialty": "Pulmonology",
+    "experience": "12 years",
+    "registrationNumber": "MED-87654",
+    "hospital": "Hospital of the University of Pennsylvania",
+    "fee": "520",
+    "availability": "Monday, Wednesday, Friday",
+    "availableToday": true,
+    "about": "Dr. Thomas Parker specializes in pulmonary diseases and critical care medicine."
+  },
+  {
+    "id": 11,
+    "name": "Dr. Sophia Wang",
+    "image": "https://i.ibb.co.com/bgM6ZYWc/Kim-David1-245x260.jpg",
+    "education": "MD, New York University",
+    "specialty": "Rheumatology",
+    "experience": "8 years",
+    "registrationNumber": "MED-43210",
+    "hospital": "NYU Langone Medical Center",
+    "fee": "470",
+    "availability": "Tuesday, Thursday",
+    "availableToday": false,
+    "about": "Dr. Sophia Wang specializes in autoimmune diseases and joint disorders."
+  },
+  {
+    "id": 12,
+    "name": "Dr. Marcus Brown",
+    "image": "https://i.ibb.co.com/Mxsy4yGn/leonard08-0.jpg",
+    "education": "MD, Cornell University",
+    "specialty": "Urology",
+    "experience": "16 years",
+    "registrationNumber": "MED-98761",
+    "hospital": "NewYork-Presbyterian Hospital",
+    "fee": "550",
+    "availability": "Monday, Wednesday, Friday",
+    "availableToday": true,
+    "about": "Dr. Marcus Brown is a urologist with expertise in minimally invasive procedures."
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
